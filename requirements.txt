@@ -1,0 +1,9 @@
+# BackCast reproduction environment. CPU is sufficient; the study ran on two CPU cores, Python 3.
+# Install recent versions:
+torch
+numpy
+pandas
+scipy
+chronos-forecasting   # public Chronos-Bolt forecaster (import name: chronos)
+granite-tsfm          # public Granite TinyTimeMixer / TTM-r2 (import name: tsfm_public)
+zstandard             # reading the GoiEner archive in prep_all.py
